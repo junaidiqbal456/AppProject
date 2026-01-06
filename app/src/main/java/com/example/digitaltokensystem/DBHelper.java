@@ -7,7 +7,7 @@ import android.content.ContentValues;
 
 /**
  * DBHelper for Hospital Token System
- * - Handles tokens and user authentications
+ * - Handles tokens and user authentication
  */
 public class DBHelper extends SQLiteOpenHelper {
 
