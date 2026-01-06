@@ -54,4 +54,4 @@ public class SignupActivity extends AppCompatActivity {
         database.close();
     }
 }
-//finished
+//finishes
