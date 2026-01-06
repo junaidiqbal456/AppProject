@@ -38,7 +38,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- Current Token Card -->
+    <!-- Current Tokens Card -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardCurrentToken"
         android:layout_width="0dp"
