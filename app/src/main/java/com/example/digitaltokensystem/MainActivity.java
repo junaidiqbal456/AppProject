@@ -56,7 +56,7 @@ public class MainActivity extends AppCompatActivity {
         // Generate token
         btnGetToken.setOnClickListener(v -> generateToken());
 
-        // Open AdminActivity
+        // Opens AdminActivity
         btnAdmin.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, AdminActivity.class)));
 
         // Open QueueActivitys
