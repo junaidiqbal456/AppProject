@@ -29,7 +29,7 @@ public class QueueActivity extends AppCompatActivity {
         rvQueue = findViewById(R.id.rvQueue);
         rvQueue.setLayoutManager(new LinearLayoutManager(this));
 
-        // Initialize Back button
+
         btnBack = findViewById(R.id.btnBack);
         btnBack.setOnClickListener(v -> finish()); // Close QueueActivity and return to MainActivity
 

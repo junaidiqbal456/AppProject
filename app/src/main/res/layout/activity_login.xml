@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         android:gravity="center_horizontal">
 
-        <!-- App Logo / Title -->
+        <!-- App Logo / Titles -->
         <TextView
             android:id="@+id/tvLoginTitle"
             android:layout_width="match_parent"

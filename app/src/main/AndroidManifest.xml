@@ -14,6 +14,7 @@
         android:theme="@style/Theme.DigitalTokenSystem"
         tools:targetApi="31">
 
+
         <activity
             android:name=".LoginActivity"
             android:exported="true">

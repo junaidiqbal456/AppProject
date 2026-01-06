@@ -125,7 +125,7 @@
             android:padding="12dp"/>
     </com.google.android.material.textfield.TextInputLayout>
 
-    <!-- Get Token Button -->
+    <!-- Get Token Buttons -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnGetToken"
         android:layout_width="0dp"

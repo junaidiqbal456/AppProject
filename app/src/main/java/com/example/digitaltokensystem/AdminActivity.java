@@ -11,7 +11,6 @@ import android.content.Intent;
 import android.widget.Toast;
 
 public class AdminActivity extends AppCompatActivity {
-
     DBHelper db;
     Button btnNextToken, btnBack;
     TextView tvCurrentToken;

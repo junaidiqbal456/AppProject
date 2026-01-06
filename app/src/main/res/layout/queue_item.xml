@@ -12,7 +12,7 @@
     app:strokeColor="#C8E6C9"
     app:strokeWidth="2dp">
 
-    <!-- Inner layout remains the same -->
+    <!-- Inners layout remains the same -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
