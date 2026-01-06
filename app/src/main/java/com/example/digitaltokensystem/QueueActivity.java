@@ -70,4 +70,4 @@ public class QueueActivity extends AppCompatActivity {
         rvQueue.setAdapter(adapter);
     }
 }
-//finished
+//finish
