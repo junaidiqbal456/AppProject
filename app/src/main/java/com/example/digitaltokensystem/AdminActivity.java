@@ -36,12 +36,12 @@ public class AdminActivity extends AppCompatActivity {
             }
         });
 
-        // Back Buttons to MainActivity
+        // Back Button to MainActivity
         btnBack.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 startActivity(new Intent(AdminActivity.this, MainActivity.class));
-                finish(); // close AdminActivity
+                finish(); // closes AdminActivity
             }
         });
     }
