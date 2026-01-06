@@ -50,7 +50,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="20dp"/>
 
-    <!-- Footer / Taglines -->
+    <!-- Footer / Tagline -->
     <TextView
         android:id="@+id/tvQueueFooter"
         android:layout_width="0dp"
