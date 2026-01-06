@@ -48,7 +48,7 @@ public class QueueAdapter extends RecyclerView.Adapter<QueueAdapter.ViewHolder> 
         return tokenList.size();
     }
 
-    // Methods to update the token list dynamically
+    // Method to update the token list dynamically
     public void updateList(ArrayList<TokenModel> newList) {
         tokenList = newList;
         notifyDataSetChanged();
