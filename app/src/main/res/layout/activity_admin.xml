@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <!-- Admin Panel Title -->
+    <TextView
+        android:id="@+id/tvAdminTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Admin Panel - Token Management"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Call Next Patient Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNextToken"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Call Next Patient"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:backgroundTint="#43A047"
+        app:cornerRadius="12dp"
+        android:elevation="6dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/tvAdminTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Current Token Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardCurrentToken"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        android:background="#BBDEFB"
+        app:layout_constraintTop_toBottomOf="@id/btnNextToken"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tvCurrentToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Current Token: --"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:gravity="center"
+            android:padding="24dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Stats Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardStats"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:background="#E8F5E9"
+        app:layout_constraintTop_toBottomOf="@id/cardCurrentToken"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/tvTotalTokens"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Tokens Issued: 0"
+                android:textSize="16sp"
+                android:textColor="#1B5E20"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvCalledTokens"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tokens Called: 0"
+                android:textSize="16sp"
+                android:textColor="#1B5E20"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvNextToken"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Next Token: 2000"
+                android:textSize="16sp"
+                android:textColor="#1B5E20"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:id="@+id/actionButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/cardStats"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNotify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Send Notification"
+            android:textAllCaps="false"
+            android:backgroundTint="#1E88E5"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="12dp"
+            android:layout_marginEnd="16dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset Tokens"
+            android:textAllCaps="false"
+            android:backgroundTint="#43A047"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="12dp"/>
+    </LinearLayout>
+
+    <!-- Back Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBack"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Back to Main"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:backgroundTint="#0D47A1"
+        app:cornerRadius="12dp"
+        android:elevation="6dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/actionButtons"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Footer -->
+    <TextView
+        android:id="@+id/tvAdminFooter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Manage patient tokens efficiently\nUpdates are live in real-time"
+        android:textColor="#0D47A1"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
