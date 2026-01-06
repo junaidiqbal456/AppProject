@@ -44,4 +44,4 @@ public class LoginActivity extends AppCompatActivity {
 }
 
 
-//finished
+//finish
