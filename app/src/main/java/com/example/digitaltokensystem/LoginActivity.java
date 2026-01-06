@@ -31,7 +31,7 @@ public class LoginActivity extends AppCompatActivity {
             Intent intent = new Intent(LoginActivity.this, MainActivity.class);
             startActivity(intent);
 
-            // Close LoginActivity so back button won't return here
+            // Closes LoginActivity so back button won't return here
             finish();
         });
 
