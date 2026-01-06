@@ -7,7 +7,7 @@
     android:padding="16dp"
     android:background="#E3F2FD">
 
-    <!-- Admin Panel Titles -->
+    <!-- Admin Panels Titles -->
     <TextView
         android:id="@+id/tvAdminTitle"
         android:layout_width="0dp"
