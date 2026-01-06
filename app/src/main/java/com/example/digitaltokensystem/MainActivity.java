@@ -59,7 +59,7 @@ public class MainActivity extends AppCompatActivity {
         // Opens AdminActivity
         btnAdmin.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, AdminActivity.class)));
 
-        // Open QueueActivitys
+        // Open QueueActivity
         btnViewQueue.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, QueueActivity.class)));
 
 
