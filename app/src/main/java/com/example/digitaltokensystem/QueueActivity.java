@@ -33,7 +33,7 @@ public class QueueActivity extends AppCompatActivity {
         btnBack = findViewById(R.id.btnBack);
         btnBack.setOnClickListener(v -> finish()); // Close QueueActivity and return to MainActivity
 
-        // Load tokens from DB
+
         loadTokens();
     }
 
@@ -65,7 +65,7 @@ public class QueueActivity extends AppCompatActivity {
         cursor.close();
         database.close();
 
-        // Initialize adapter and attach to RecyclerView
+
         adapter = new QueueAdapter(tokenList);
         rvQueue.setAdapter(adapter);
     }

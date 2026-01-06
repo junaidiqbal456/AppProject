@@ -62,7 +62,7 @@ public class MainActivity extends AppCompatActivity {
         // Open QueueActivity
         btnViewQueue.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, QueueActivity.class)));
 
-        // Handler to check token status periodically
+
         handler = new Handler();
         checkTokenRunnable = new Runnable() {
             @Override
